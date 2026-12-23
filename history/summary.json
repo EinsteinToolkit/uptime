@@ -4,7 +4,7 @@
     "url": "https://www.einsteintoolkit.org",
     "icon": "https://icons.duckduckgo.com/ip3/www.einsteintoolkit.org.ico",
     "slug": "einstein-toolkit-website",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 671,
     "timeDay": 1041,
-    "timeWeek": 581,
+    "timeWeek": 624,
     "timeMonth": 905,
     "timeYear": 681,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 345,
     "timeDay": 170,
-    "timeWeek": 249,
+    "timeWeek": 258,
     "timeMonth": 234,
     "timeYear": 337,
     "dailyMinutesDown": {}
@@ -48,9 +48,9 @@
     "uptimeYear": "100.00%",
     "time": 1307,
     "timeDay": 4509,
-    "timeWeek": 1410,
+    "timeWeek": 1330,
     "timeMonth": 865,
-    "timeYear": 1265,
+    "timeYear": 1263,
     "dailyMinutesDown": {}
   },
   {
@@ -66,7 +66,7 @@
     "uptimeYear": "100.00%",
     "time": 590,
     "timeDay": 829,
-    "timeWeek": 778,
+    "timeWeek": 824,
     "timeMonth": 800,
     "timeYear": 659,
     "dailyMinutesDown": {}
@@ -120,7 +120,7 @@
     "uptimeYear": "100.00%",
     "time": 396,
     "timeDay": 234,
-    "timeWeek": 180,
+    "timeWeek": 188,
     "timeMonth": 177,
     "timeYear": 331,
     "dailyMinutesDown": {}
